@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TI Fire Maintenance</title>
+<meta name="description" content="Aito Firework – Texas Instruments fire alarm &amp; protection maintenance app">
+<meta name="theme-color" content="#13254a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TI Fire">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+html,body{margin:0;height:100%;background:#13254a;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+#app{position:fixed;inset:0;width:100%;height:100%;border:0;background:#f4f5f7;padding-top:env(safe-area-inset-top)}
+#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff;transition:opacity .3s}
+#splash img{width:96px;height:96px}
+#splash a{color:#fde68a;font-size:14px}
+</style>
+</head>
+<body>
+<div id="splash"><img src="icon.svg" alt=""><div style="font-weight:700;font-size:18px">TI Fire Maintenance</div><div style="opacity:.8;font-size:13px">Loading…</div><a href="https://script.google.com/macros/s/AKfycbyrD95DyxI65vOr5ZKGnh1_jiNniPG9S1NRD3lDXd-qDHrxDjCt9JwqloWPo33DSJlc/exec">Open the app directly</a></div>
+<iframe id="app" title="TI Fire Maintenance" src="https://script.google.com/macros/s/AKfycbyrD95DyxI65vOr5ZKGnh1_jiNniPG9S1NRD3lDXd-qDHrxDjCt9JwqloWPo33DSJlc/exec" allow="clipboard-write" onload="document.getElementById('splash').style.opacity=0;setTimeout(function(){document.getElementById('splash').style.display='none'},300)"></iframe>
+</body>
+</html>
